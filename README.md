@@ -19,22 +19,24 @@
 - 👀 I’m interested in exoplanets/ML/AI and a keen hiker.
 - 🌱 I’m currently learning Machine Learning Explainability, SHAP values etc.
 - 💞️ I’m looking to collaborate on anything!
-- 📫 Check out my [Portfolio](https://github.com/sourestdeeds/dataSciencePortfolio) - A sneak peak of **[`firefly`](https://github.com/sourestdeeds/firefly)** is below!
-
-<!---
-sourestdeeds/sourestdeeds is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 📫 Check out my [Portfolio](https://sourestdeeds.github.io), which contains my projects and a blog on the development of **[`firefly`](https://github.com/sourestdeeds/firefly)**. A sneak peek is below!
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
-- [Clustering](https://sourestdeeds.github.io/blog/clustering/)
-- [Supervised Learning](https://sourestdeeds.github.io/blog/supervised-learning/)
-- [Nobel Prize Winners](https://sourestdeeds.github.io/blog/nobel-prize-winners/)
-- [Google Play Store Reviews](https://sourestdeeds.github.io/blog/google-play-store-reviews/)
-- [Model Cards](https://sourestdeeds.github.io/blog/model-cards/)
+- [The Bootstrap and the Depth of a Transit](https://sourestdeeds.github.io/blog/the-bootstrap-and-the-depth-of-a-transit/)
+- [Are Planet Radii From TESS Too Small?](https://sourestdeeds.github.io/blog/are-planet-radii-from-tess-too-small/)
+- [Firefly: Bad Points and Slow Noise](https://sourestdeeds.github.io/blog/firefly-bad-points-and-slow-noise/)
+- [Firefly: Checking a Fit With a Stopwatch](https://sourestdeeds.github.io/blog/firefly-checking-with-a-stopwatch/)
+- [Six Fits of One Planet, and Why They Disagreed](https://sourestdeeds.github.io/blog/six-fits-of-one-planet/)
 <!-- BLOG-POST-LIST:END -->
 
+### Firefly
+[Firefly](https://github.com/sourestdeeds/firefly) is a pipeline, written in Python, which fits the transits of exoplanets with [TransitFit](https://github.com/SPEARNET/TransitFit). Given only the name of a planet, it finds the priors in the exoplanet archives, downloads the lightcurves and runs the fit. It makes use of data from TESS, JWST, HST, Kepler, K2 and CHEOPS, and is described in the [documentation](https://sourestdeeds.github.io/firefly/).
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sourestdeeds/firefly/main/firefly/data/filter_0.png?token=ACSJ3D7C7KDFPAFUZD7RNULAK7E6A">
+  <img src="https://raw.githubusercontent.com/sourestdeeds/firefly/main/docs/images/console_wasp43b.gif" alt="A terminal running firefly('wasp43b'), from the priors to the result">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sourestdeeds/firefly/main/docs/images/density_star_planet_wasp43b.webp" alt="The folded transits of WASP-43 b with the fitted curve, the residuals below, and an inset of the star and planet">
 </p>
