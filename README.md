@@ -13,11 +13,11 @@ I am a Data Scientist with a background in mathematics, and an interest in apply
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Firefly: A Little More Noise](https://sourestdeeds.github.io/blog/firefly-a-little-more-noise/)
 - [Firefly: Are the Errors Honest?](https://sourestdeeds.github.io/blog/firefly-are-the-errors-honest/)
 - [Firefly: Fourteen Planets, Twice](https://sourestdeeds.github.io/blog/firefly-fourteen-planets-twice/)
 - [The Bootstrap and the Depth of a Transit](https://sourestdeeds.github.io/blog/the-bootstrap-and-the-depth-of-a-transit/)
 - [Are Planet Radii From TESS Too Small?](https://sourestdeeds.github.io/blog/are-planet-radii-from-tess-too-small/)
-- [Firefly: Bad Points and Slow Noise](https://sourestdeeds.github.io/blog/firefly-bad-points-and-slow-noise/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Tools
