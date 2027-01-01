@@ -13,11 +13,11 @@ I am a Data Scientist with a background in mathematics, and an interest in apply
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Firefly: Testing Limb Darkening and a Model of the Noise](https://sourestdeeds.github.io/blog/firefly-limb-darkening-and-correlated-noise/)
 - [Firefly: Testing a Correction for Correlated Noise](https://sourestdeeds.github.io/blog/firefly-an-idea-that-did-not-survive/)
 - [Firefly: Allowing for Extra Noise in TESS Lightcurves](https://sourestdeeds.github.io/blog/firefly-a-little-more-noise/)
 - [Firefly: Testing the Errors of a Fit](https://sourestdeeds.github.io/blog/firefly-are-the-errors-honest/)
 - [Firefly: Testing the Default Settings on 14 Planets](https://sourestdeeds.github.io/blog/firefly-fourteen-planets-twice/)
-- [The Bootstrap and the Depth of a Transit](https://sourestdeeds.github.io/blog/the-bootstrap-and-the-depth-of-a-transit/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Tools
